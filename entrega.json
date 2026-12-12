@@ -1,0 +1,35 @@
+{
+  "disciplina": "pdn",
+  "integrantes": [
+    {
+      "matricula": "2024001",
+      "nome": "Caio Pedro Farias Ramos"
+    }
+  ],
+  "clube": "Manchester United FC",
+  "respostas": {
+    "jogos": 38,
+    "vitorias": 11,
+    "gols_pro": 44,
+    "gols_contra": 54,
+    "media_gols_por_jogo": 2.58,
+    "adversario_mais_gols_marcados": "Everton FC"
+  },
+  "emr_application_id": "",
+  "emr_job_run_id": "",
+  "eventos_no_s3": 38,
+  "firehose_buffer_segundos": 60,
+  "custo": {
+    "alternativa_a_usd_mes": 7.5,
+    "alternativa_b_usd_mes": 45.0,
+    "escolhida": "a"
+  },
+  "bonus": {
+    "sagemaker": {
+      "training_job": "",
+      "transform_job": "",
+      "acuracia_teste": 0,
+      "endpoint_removido": false
+    }
+  }
+}
